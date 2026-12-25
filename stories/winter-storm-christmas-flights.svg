@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Illustration of an airplane waiting in falling snow on Christmas morning">
+  <rect width="1200" height="675" fill="#10243e"/>
+  <rect y="470" width="1200" height="205" fill="#e9eef4"/>
+  <g fill="#ffffff" opacity="0.95">
+    <circle cx="90" cy="70" r="7"/><circle cx="210" cy="140" r="5"/><circle cx="330" cy="60" r="8"/>
+    <circle cx="470" cy="120" r="5"/><circle cx="590" cy="55" r="7"/><circle cx="720" cy="150" r="5"/>
+    <circle cx="845" cy="70" r="8"/><circle cx="970" cy="135" r="5"/><circle cx="1090" cy="60" r="7"/>
+    <circle cx="150" cy="250" r="5"/><circle cx="1030" cy="255" r="6"/><circle cx="650" cy="230" r="5"/>
+    <circle cx="400" cy="215" r="6"/><circle cx="890" cy="330" r="5"/><circle cx="260" cy="345" r="5"/>
+  </g>
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M70 180 l28 28 M98 180 l-28 28 M84 172 v44 M62 194 h44"/>
+    <path d="M1080 190 l28 28 M1108 190 l-28 28 M1094 182 v44 M1072 204 h44"/>
+    <path d="M560 300 l24 24 M584 300 l-24 24 M572 293 v38 M553 312 h38"/>
+  </g>
+  <!-- airplane silhouette -->
+  <g fill="#f4f6f8">
+    <path d="M205 430 Q215 385 300 378 L760 360 Q900 356 985 405 Q1010 420 985 438 Q900 468 740 466 L300 462 Q215 460 205 430 Z"/>
+    <path d="M285 385 L205 255 Q195 238 220 240 L300 245 L405 372 Z" fill="#c9a227"/>
+    <path d="M520 455 L405 585 Q390 602 420 600 L520 595 L665 460 Z" fill="#d7dee7"/>
+    <path d="M610 365 L735 250 Q755 232 775 252 L790 268 L720 368 Z" fill="#d7dee7"/>
+  </g>
+  <g fill="#10243e">
+    <circle cx="430" cy="410" r="13"/><circle cx="490" cy="408" r="13"/><circle cx="550" cy="406" r="13"/>
+    <circle cx="610" cy="404" r="13"/><circle cx="670" cy="402" r="13"/><circle cx="730" cy="400" r="13"/>
+    <circle cx="790" cy="400" r="13"/><circle cx="850" cy="404" r="13"/>
+  </g>
+  <rect x="120" y="520" width="960" height="14" fill="#8a6d14"/>
+  <g fill="#10243e"><rect x="180" y="560" width="120" height="12"/><rect x="390" y="560" width="120" height="12"/><rect x="600" y="560" width="120" height="12"/><rect x="810" y="560" width="120" height="12"/></g>
+  <text x="600" y="105" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="bold" fill="#e8cc6a">CHRISTMAS MORNING</text>
+  <text x="600" y="160" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" letter-spacing="4" fill="#ffffff">WINTER STORM TRAVEL</text>
+</svg>
